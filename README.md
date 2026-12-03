@@ -1,5 +1,5 @@
 # 梦境解析应用后端服务（zhimengjing-backend）
-
+用户admin,密码password
 ## 项目介绍
 
 `zhimengjing-backend`是“梦境解析应用”的后端服务，为Web管理后台和C端小程序提供全面的数据接口和业务逻辑支持。该项目采用Spring Boot分层架构，旨在实现一个功能完备、可扩展的梦境分析平台。
